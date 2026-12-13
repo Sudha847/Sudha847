@@ -26,9 +26,9 @@
 
 ## 🌐 Connect With Me
 
-- LinkedIn: [Your LinkedIn Profile]()
+- LinkedIn: 
 - GitHub: [sudha847](https://github.com/sudha847)
-- YouTube: [Technology With Sudha]()
+
 
 ---
 
