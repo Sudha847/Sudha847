@@ -10,6 +10,14 @@
 
 ---
 
+## 🌐 Socials:
+
+- LinkedIn: 
+- GitHub: [sudha847](https://github.com/sudha847)
+
+
+---
+
 ## 💻 My Tech Stack
 
 
@@ -51,13 +59,6 @@
 
 ---
 
-## 🌐 Connect With Me
-
-- LinkedIn: 
-- GitHub: [sudha847](https://github.com/sudha847)
-
-
----
 
 ## 📊 GitHub Stats
 
