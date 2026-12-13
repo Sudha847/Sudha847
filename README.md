@@ -26,9 +26,9 @@
 
 ## 🌐 Connect With Me
 
-- LinkedIn: [Your LinkedIn Profile](YOUR_LINKEDIN_URL)
+- LinkedIn: [Your LinkedIn Profile]()
 - GitHub: [sudha847](https://github.com/sudha847)
-- YouTube: [Technology With Sudha](YOUR_YOUTUBE_URL)
+- YouTube: [Technology With Sudha]()
 
 ---
 
@@ -46,4 +46,4 @@
 
 ## 💻 Most Used Languages
 
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sudha847&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sudha847&layout=compact&theme=tokyonight)
