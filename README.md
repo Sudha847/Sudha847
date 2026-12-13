@@ -57,6 +57,10 @@
 
 - LinkedIn: 
 - GitHub: [sudha847](https://github.com/sudha847)
+- 
+[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-F58025?logo=stackoverflow&logoColor=white)](YOUR_STACKOVERFLOW_URL)
+
+[![Medium](https://img.shields.io/badge/Medium-000000?logo=medium&logoColor=white)](YOUR_MEDIUM_URL)
 
 
 
