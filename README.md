@@ -32,11 +32,9 @@
 
 ## 🔥 GitHub Streak
 
-## 🔥 GitHub Streak
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=sudha847&theme=tokyonight)
 
-## 💻 Most Used Languages
 
 ## 💻 Most Used Languages
 
