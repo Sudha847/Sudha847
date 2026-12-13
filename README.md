@@ -1,6 +1,6 @@
 # Hi, I'm Sudha Gupta 👋
 
-### Aspiring Software Engineer 
+### 🔭 Aspiring Software Engineer 
 
 - 🎓 BCA Graduate (2025)
 - 💻 Interested in Full Stack Development.
