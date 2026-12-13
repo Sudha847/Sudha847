@@ -10,15 +10,7 @@
 
 ---
 
-## 🌐 Socials:
-
-- LinkedIn: 
-- GitHub: [sudha847](https://github.com/sudha847)
-
-
----
-
-## 💻 My Tech Stack
+## 💻 My Tech Stack:
 
 
 ### 🎨 Frontend Development
@@ -57,10 +49,20 @@
 ![JSON](https://img.shields.io/badge/JSON-000000?logo=json&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
 
+
+
 ---
 
+## 🌐 Socials:
 
-## 📊 GitHub Stats
+- LinkedIn: 
+- GitHub: [sudha847](https://github.com/sudha847)
+
+
+
+---
+
+## 📊 GitHub Stats:
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sudha847&show_icons=true&theme=tokyonight)
 
