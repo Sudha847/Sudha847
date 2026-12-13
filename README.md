@@ -2,11 +2,12 @@
 
 ### 🔭 Aspiring Software Engineer 
 
-- 🎓 BCA Graduate (2025)
-- 💻 Interested in Full Stack Development.
-- 🌱 Currently learning React and Java.
-- 🚀 Building real-world web applications.
-- 🎯 My goal is to become a Software Engineer.
+- 🔭Aspiring Software Engineer
+- 💻 Interested in software engineering and backend development
+- 🚀 Building real-world applications & Exploring New Technologies 🚀
+- 🌍 Interested in international opportunities
+- 🌱 Currently Learning DSA, Java, React and Advanced Web Development
+- ⚡ Fun Fact: I never stop learning, exploring new technologies, and improving my coding skills! 💻🚀
 
 ## 💻 My Tech Stack
 
