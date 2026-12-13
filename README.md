@@ -1,19 +1,17 @@
-##👋 Hi, I'm Sudha Gupta
+# Hi, I'm Sudha Gupta 👋
 
-💻 Aspiring Software Engineer 
-🚀 Passionate about Web Development and Software Development.
-🎓 BCA Graduate (2025)
-💻 Interested in Full Stack Web Development
-🌱 Currently Learning React and Java
-🚀 Building Real-World Projects
-🎯 Goal: To Become a Professional Software Engineer
-⚡ Fun Fact: I Love Learning New Technologies!
+### Aspiring Software Engineer 
 
+- 🎓 BCA Graduate (2025)
+- 💻 Interested in Full Stack Development.
+- 🌱 Currently learning React and Java.
+- 🚀 Building real-world web applications.
+- 🎯 My goal is to become a Software Engineer.
 
 ## 💻 My Tech Stack
 
-![HTML](https://img.shields.io/badge/HTML5-orange)
-![CSS](https://img.shields.io/badge/CSS3-blue)
+![HTML](https://img.shields.io/badge/HTML-orange)
+![CSS](https://img.shields.io/badge/CSS-blue)
 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow)
 ![React](https://img.shields.io/badge/React-blue)
 ![PHP](https://img.shields.io/badge/PHP-purple)
